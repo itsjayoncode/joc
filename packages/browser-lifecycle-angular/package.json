@@ -46,7 +46,7 @@
     "@angular/core": "^20.3.26",
     "@angular/platform-browser": "^20.3.26",
     "@jayoncode/browser-lifecycle": "workspace:*",
-    "zone.js": "~0.15.0"
+    "zone.js": "~0.16.2"
   },
   "publishConfig": {
     "access": "public",
