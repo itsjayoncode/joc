@@ -159,7 +159,7 @@
   "devDependencies": {
     "@jayoncode/browser-lifecycle": "workspace:*",
     "@jayoncode/object-diff": "workspace:*",
-    "esbuild": "^0.28.1",
+    "esbuild": "^0.28.2",
     "fake-indexeddb": "^6.0.0"
   },
   "publishConfig": {
