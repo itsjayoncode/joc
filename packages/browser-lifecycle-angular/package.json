@@ -41,12 +41,12 @@
     "@jayoncode/browser-lifecycle": "^0.3.0"
   },
   "devDependencies": {
-    "@angular/common": "^20.3.26",
-    "@angular/compiler": "^20.3.26",
-    "@angular/core": "^20.3.26",
-    "@angular/platform-browser": "^20.3.26",
+    "@angular/common": "^20.3.30",
+    "@angular/compiler": "^20.3.30",
+    "@angular/core": "^20.3.30",
+    "@angular/platform-browser": "^20.3.30",
     "@jayoncode/browser-lifecycle": "workspace:*",
-    "zone.js": "~0.15.0"
+    "zone.js": "~0.16.2"
   },
   "publishConfig": {
     "access": "public",
